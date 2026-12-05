@@ -739,6 +739,10 @@ if decision == "1":
     print(f"The {chosen_sidekick} bravely faces the challenge!")
 else:
     print(f"The {chosen_sidekick} runs away to safety.")
+if decision == "1":
+    print(f"The {chosen_sidekick} proves they are the perfect companion!")
+else:
+    print(f"The {chosen_sidekick} may need to earn your trust again.")
 
 
 
