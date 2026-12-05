@@ -693,4 +693,12 @@ for number, sidekick in enumerate(sidekicks, 1):
 chosen_sidekick = sidekicks[choice - 1]
 
 print(f"You chose the {chosen_sidekick}!")
+abilities = {
+    "Wizard": "powerful magic",
+    "Warrior": "strong attacks",
+    "Rogue": "stealth and speed"
+}
+
+print(f"The {chosen_sidekick} has {abilities[chosen_sidekick]}.")
+
 
