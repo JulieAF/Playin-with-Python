@@ -714,6 +714,13 @@ strengths = {
 }
 
 print(f"Strength rating: {strengths[chosen_sidekick]}/10")
+weaknesses = {
+    "Wizard": "low physical strength",
+    "Warrior": "slow movement",
+    "Rogue": "weak defense"
+}
+
+print(f"Weakness: {weaknesses[chosen_sidekick]}")
 
 
 
