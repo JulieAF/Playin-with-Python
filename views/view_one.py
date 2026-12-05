@@ -721,6 +721,13 @@ weaknesses = {
 }
 
 print(f"Weakness: {weaknesses[chosen_sidekick]}")
+loyalty = {
+    "Wizard": 7,
+    "Warrior": 10,
+    "Rogue": 6
+}
+
+print(f"Loyalty rating: {loyalty[chosen_sidekick]}/10")
 
 
 
