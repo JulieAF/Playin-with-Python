@@ -700,5 +700,13 @@ abilities = {
 }
 
 print(f"The {chosen_sidekick} has {abilities[chosen_sidekick]}.")
+personalities = {
+    "Wizard": "wise and mysterious",
+    "Warrior": "brave and loyal",
+    "Rogue": "clever and sneaky"
+}
+
+print(f"The {chosen_sidekick} is {personalities[chosen_sidekick]}.")
+
 
 
