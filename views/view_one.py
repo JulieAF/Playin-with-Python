@@ -684,3 +684,8 @@ hero["familiar"] = {
 
 print("Your familiar has been saved!")
 print(hero)
+sidekicks = ["Wizard", "Warrior", "Rogue"]
+
+print("Choose a sidekick:")
+for number, sidekick in enumerate(sidekicks, 1):
+    print(f"{number}. {sidekick}")
