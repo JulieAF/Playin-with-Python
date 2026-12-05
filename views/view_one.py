@@ -689,3 +689,8 @@ sidekicks = ["Wizard", "Warrior", "Rogue"]
 print("Choose a sidekick:")
 for number, sidekick in enumerate(sidekicks, 1):
     print(f"{number}. {sidekick}")
+    choice = int(input("Enter your choice: "))
+chosen_sidekick = sidekicks[choice - 1]
+
+print(f"You chose the {chosen_sidekick}!")
+
