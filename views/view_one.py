@@ -730,6 +730,15 @@ loyalty = {
 print(f"Loyalty rating: {loyalty[chosen_sidekick]}/10")
 print(f"\nThe {chosen_sidekick} faces a dangerous challenge!")
 print("They must decide how to respond.")
+print("1. Face the challenge")
+print("2. Run away")
+
+decision = input("Choose an option: ")
+
+if decision == "1":
+    print(f"The {chosen_sidekick} bravely faces the challenge!")
+else:
+    print(f"The {chosen_sidekick} runs away to safety.")
 
 
 
