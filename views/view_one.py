@@ -728,6 +728,8 @@ loyalty = {
 }
 
 print(f"Loyalty rating: {loyalty[chosen_sidekick]}/10")
+print(f"\nThe {chosen_sidekick} faces a dangerous challenge!")
+print("They must decide how to respond.")
 
 
 
