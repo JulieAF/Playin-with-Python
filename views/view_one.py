@@ -778,3 +778,7 @@ class NewEvolution:
         self.identity = "self_defined"
 
 heroine = NewEvolution()
+while True:
+    heroine.evolve()
+    heroine.learn()
+    heroine.expand()
