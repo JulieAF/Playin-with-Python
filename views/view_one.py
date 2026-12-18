@@ -756,3 +756,7 @@ def death_of_the_old_self():
     past = ["fear", "doubt", "expectations", "limitations"]
     past.clear()
     return "She dies to the life that once defined her."
+heroine = None
+future = None
+
+print("Between who she was and who she will become, there is darkness.")
