@@ -764,3 +764,7 @@ while heroine.holds_on:
     heroine.release()
 
 print("She stops fighting the inevitable.")
+def transform(pain):
+    strength = pain + courage
+    wisdom = strength * experience
+    return wisdom
