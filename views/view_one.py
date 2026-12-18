@@ -748,3 +748,7 @@ else:
 heroine = "who_she_was"
 heroine.awaken()
 print("Something inside her knows there is more.")
+def break_the_old_self():
+    identity = "everything_she_once_knew"
+    identity = None
+    return "The old version of her can no longer survive."
