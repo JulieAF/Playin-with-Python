@@ -771,3 +771,10 @@ def transform(pain):
 heroine.power = heroine.take_back("herself")
 heroine.voice = "unapologetic"
 heroine.worth = float("inf")
+class NewEvolution:
+    def __init__(self):
+        self.fear = 0
+        self.potential = float("inf")
+        self.identity = "self_defined"
+
+heroine = NewEvolution()
