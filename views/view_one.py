@@ -752,3 +752,7 @@ def break_the_old_self():
     identity = "everything_she_once_knew"
     identity = None
     return "The old version of her can no longer survive."
+def death_of_the_old_self():
+    past = ["fear", "doubt", "expectations", "limitations"]
+    past.clear()
+    return "She dies to the life that once defined her."
