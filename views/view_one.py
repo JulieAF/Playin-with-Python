@@ -768,3 +768,6 @@ def transform(pain):
     strength = pain + courage
     wisdom = strength * experience
     return wisdom
+heroine.power = heroine.take_back("herself")
+heroine.voice = "unapologetic"
+heroine.worth = float("inf")
