@@ -760,3 +760,7 @@ heroine = None
 future = None
 
 print("Between who she was and who she will become, there is darkness.")
+while heroine.holds_on:
+    heroine.release()
+
+print("She stops fighting the inevitable.")
