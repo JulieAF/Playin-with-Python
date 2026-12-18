@@ -745,4 +745,6 @@ else:
     print(f"The {chosen_sidekick} may need to earn your trust again.")
 
 
-
+heroine = "who_she_was"
+heroine.awaken()
+print("Something inside her knows there is more.")
