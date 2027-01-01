@@ -800,3 +800,8 @@ next_hero.learn(["courage", "discipline", "sacrifice"])
 next_hero.experience += 1
 for lesson in mentor.lifetime_lessons:
     next_hero.learn(lesson)
+try:
+    next_hero.complete_trial()
+except Failure:
+    next_hero.gain_experience()
+    next_hero.strengthen_resolve()
