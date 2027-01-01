@@ -795,3 +795,6 @@ print("She did not return as who she was. She returned as who she was meant to b
 next_hero = Hero(name="Unknown", potential="Limitless")
 mentor = Hero(name="The Last Guardian", status="Retiring")
 mentor.discover(next_hero)
+next_hero.training.start()
+next_hero.learn(["courage", "discipline", "sacrifice"])
+next_hero.experience += 1
