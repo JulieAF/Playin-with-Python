@@ -811,3 +811,6 @@ next_hero.ready = False  # Still more to learn.
 next_hero.missions.assign("Protect the innocent")
 next_hero.missions.assign("Stand against darkness")
 next_hero.missions.assign("Lead without fear")
+mentor.intervene = False
+next_hero.take_command()
+next_hero.make_own_choices()
