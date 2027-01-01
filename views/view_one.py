@@ -798,3 +798,5 @@ mentor.discover(next_hero)
 next_hero.training.start()
 next_hero.learn(["courage", "discipline", "sacrifice"])
 next_hero.experience += 1
+for lesson in mentor.lifetime_lessons:
+    next_hero.learn(lesson)
