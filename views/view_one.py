@@ -808,3 +808,6 @@ except Failure:
 next_hero.unlock_abilities()
 next_hero.confidence += 100
 next_hero.ready = False  # Still more to learn.
+next_hero.missions.assign("Protect the innocent")
+next_hero.missions.assign("Stand against darkness")
+next_hero.missions.assign("Lead without fear")
