@@ -817,3 +817,6 @@ next_hero.make_own_choices()
 next_hero.receive(mantle=mentor.legacy)
 next_hero.receive(title="Guardian")
 mentor.legacy_holder = next_hero
+mentor.active = False
+mentor.weapons.decommission()
+mentor.final_message = "The future belongs to you."
