@@ -791,3 +791,7 @@ while True:
     }
 
 print("She did not return as who she was. She returned as who she was meant to become.")
+
+next_hero = Hero(name="Unknown", potential="Limitless")
+mentor = Hero(name="The Last Guardian", status="Retiring")
+mentor.discover(next_hero)
