@@ -820,3 +820,7 @@ mentor.legacy_holder = next_hero
 mentor.active = False
 mentor.weapons.decommission()
 mentor.final_message = "The future belongs to you."
+next_hero.status = "Active"
+next_hero.title = "The New Guardian"
+next_hero.protect_the_world()
+print("The hero is gone. Long live the hero.")
