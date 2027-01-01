@@ -805,3 +805,6 @@ try:
 except Failure:
     next_hero.gain_experience()
     next_hero.strengthen_resolve()
+next_hero.unlock_abilities()
+next_hero.confidence += 100
+next_hero.ready = False  # Still more to learn.
