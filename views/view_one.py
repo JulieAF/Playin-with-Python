@@ -814,3 +814,6 @@ next_hero.missions.assign("Lead without fear")
 mentor.intervene = False
 next_hero.take_command()
 next_hero.make_own_choices()
+next_hero.receive(mantle=mentor.legacy)
+next_hero.receive(title="Guardian")
+mentor.legacy_holder = next_hero
